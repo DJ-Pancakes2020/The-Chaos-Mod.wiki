@@ -1,0 +1,1 @@
+This is where you can find all the item including Weapons, Tools, And More.
